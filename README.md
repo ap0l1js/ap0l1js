@@ -1,12 +1,11 @@
 <h1 align="center">Hi 👋, I'm Poli</h1>
 <h3 align="center">A passionate Fullstack developer from Luanda</h3>
 
-[![Ap0l1s GitHub stats](https://github-readme-stats.vercel.app/api?username=ap0l1js&show_icons=true&theme=radical)](https://github.com/ap0l1js/github-readme-stats)
 <h2>⚡️ A Few Quick Facts</h2>
 <ul>
 <li>🧐 Learning about <strong>serverless architectures</strong> and a bit of <strong>ML</strong>.</li>
 <li>👨‍💻 Most of my projects are available on <a href="https://github.com/ap0l1js">Github</a>.</li>
-<li>💬 Ping me about <strong>React, Next.js, React ative, and Node</strong>.</li>
+<li>💬 Ping me about <strong>React, Next.js, React Native, Node, Go, and cloud</strong>.</li>
 <li>📫 How to reach me **apolinariomanueljs@gmail.com** </li>
 </ul>
 
