@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Poli</h1>
-<h3 align="center">A passionate Fullstack developer from Luanda</h3>
+<h3 align="center">A passionate Senior Software Engineer</h3>
 
 <h2>⚡️ A Few Quick Facts</h2>
 <ul>
